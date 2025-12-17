@@ -1,0 +1,83 @@
+.conteudo {
+position: relative;
+display: flex;
+align-items: flex-start;
+justify-content: flex-end;
+}
+
+.background {
+    height: 50vh;
+    position: static;
+    left: 0;
+}
+
+.info {
+    width: 60%;
+    margin-right: 90px;
+    color: aqua;
+    margin-top: 40px;
+}
+
+input {
+   border: 1px solid #999999;
+   border-radius: 22px; 
+   min-width: 250px;
+   width: 70%;
+   margin-right: 15px;
+   background: transparent;
+   font-size: 18px;
+   padding: 10px;
+   color: #FFFFFF;
+}
+
+button {
+   border: 1px solid #999999;
+   border-radius: 22px; 
+   min-width: 250px;
+   color: #FFFF;
+   margin-right: 15px;
+   background: #2D333B;;
+   font-size: 18px;
+   padding: 10px;
+   
+}
+button.hover {
+background-color: #FAFAFA40;
+}
+
+.perfil {
+    display:flex;
+    margin: 40px 0;
+}
+
+.profile {
+    border-radius: 60px;
+    width: 120px;
+    height: 120px;
+    border: 2px solid #E5e5e5;
+    margin-right: 32px;
+
+    
+}
+
+.perfil p {
+    color: #9999;
+    font-size: 24px;
+    margin: 0;
+    margin: 20px 0 0 0;
+}
+
+.perfil span {
+    display: block;
+    color: #999999;
+    font-size: 12px;
+    margin: 0;
+}
+
+.repositorio {
+    font-size: 32px;
+    color: #FFFFFF;
+    margin: 30px 0;
+    text-align: center;
+    padding: 20px;
+}
